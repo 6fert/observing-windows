@@ -1,0 +1,47 @@
+{
+  "name": "observing-windows",
+  "version": "0.1.0",
+  "description": "Compute practical stargazing windows (dark sky, radiant height, Moon interference) for meteor showers from any location on Earth.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "DATA.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "example": "node examples/basic.js",
+    "test:types": "tsc --noEmit --strict --module nodenext --moduleResolution nodenext --target es2022 types-check/check.ts",
+    "check": "npm test && npm run test:types"
+  },
+  "keywords": [
+    "astronomy",
+    "meteor-shower",
+    "stargazing",
+    "observing",
+    "moon",
+    "twilight",
+    "astronomy-engine"
+  ],
+  "license": "MIT",
+  "homepage": "https://universoinedito.com",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "astronomy-engine": "2.1.19"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2"
+  },
+  "author": "Agustín Seifert (Universo Inédito) <https://universoinedito.com>"
+}

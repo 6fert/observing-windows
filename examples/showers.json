@@ -1,0 +1,8 @@
+{
+  "note": "SYNTHETIC EXAMPLE DATA. These three showers are invented for demos and tests; they do not describe real meteor showers. Replace them with radiant positions from a source you trust.",
+  "showers": [
+    { "id": "synthetic-north", "name": "Synthetic North", "solarLongitude": 120, "raDeg": 300, "decDeg": 45 },
+    { "id": "synthetic-equatorial", "name": "Synthetic Equatorial", "solarLongitude": 200, "raDeg": 30, "decDeg": 10 },
+    { "id": "synthetic-south", "name": "Synthetic South", "solarLongitude": 300, "raDeg": 120, "decDeg": -40 }
+  ]
+}
