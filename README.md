@@ -21,7 +21,7 @@ recommended.endMs;    // 2026-10-13 03:40 UTC
 recommended.best;     // { radiantAltitude: 49, moonPhase: 'Waxing Crescent', quality: 'favorable', ... }
 ```
 
-Under the hood it uses [`astronomy-engine`](https://github.com/cosinekitty/astronomy) for all positions. There is no network access, no API key and no browser dependency; it runs in Node.js ≥ 18 and in bundlers.
+Under the hood it uses [`astronomy-engine`](https://github.com/cosinekitty/astronomy) for all positions. There is no network access, no API key and no browser dependency; it runs in Node.js ≥ 20 and in bundlers.
 
 ## Why
 

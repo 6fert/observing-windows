@@ -35,7 +35,7 @@
   "license": "MIT",
   "homepage": "https://universoinedito.com",
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
   },
   "dependencies": {
     "astronomy-engine": "2.1.19"
